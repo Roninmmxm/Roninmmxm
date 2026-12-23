@@ -21,6 +21,11 @@ Most of my work is around the GxT model: key levels, swing points, SMT and candl
 
 `Python` `Pine Script` `MQL5` `TradingView` `MetaTrader 5` `Obsidian`
 
+## Connect With Me
+
+- 📈 [TradingView](https://www.tradingview.com/u/Ronin-MMXM/)
+- 𝕏 [@roninmmxm](https://x.com/roninmmxm)
+
 ## Current Focus
 
 Finishing the full GxT rule set in Python before I score it. Concepts first, backtest second, live alerts last.
